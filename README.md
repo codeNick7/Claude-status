@@ -2,8 +2,6 @@
 
 A macOS menu bar widget that shows your [Claude Code](https://claude.ai/code) usage at a glance — no browser tab needed.
 
-![claude-status-widget showing 5h 58% · 7d 28% · [1]](docs/screenshot.png)
-
 ## What it shows
 
 ```
@@ -204,7 +202,6 @@ claude-status-widget/
 ├── launch.sh          — convenience launcher for Login Items / launchd
 ├── requirements.txt   — Python dependencies
 ├── docs/
-│   ├── screenshot.png — (add your own after first run)
 │   └── plan/
 │       └── widget-plan.md
 └── README.md
