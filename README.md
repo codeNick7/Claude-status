@@ -2,6 +2,10 @@
 
 A macOS menu bar widget that shows your [Claude Code](https://claude.ai/code) usage at a glance — no browser tab needed.
 
+![Menu bar showing Claude icon with 5h 17% · 7d 31% · [3]](docs/screenshot.png)
+
+![Dropdown showing rate limit bars, session count, and last-updated time](docs/screenshot2.png)
+
 ## What it shows
 
 ```
@@ -202,6 +206,8 @@ claude-status-widget/
 ├── launch.sh          — convenience launcher for Login Items / launchd
 ├── requirements.txt   — Python dependencies
 ├── docs/
+│   ├── screenshot.png     — menu bar widget in the menu bar
+│   ├── screenshot2.png    — dropdown with rate limit bars
 │   └── plan/
 │       └── widget-plan.md
 └── README.md

@@ -11,5 +11,5 @@ __pycache__/
 # Dev/testing directory (not needed for distribution)
 live/
 
-# Working screenshots (add your own to docs/)
-Screenshot*.png
+# Root-level working screenshots (committed copies live in docs/)
+/Screenshot*.png
